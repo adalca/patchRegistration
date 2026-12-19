@@ -26,6 +26,6 @@ Please also feel free to email us at {adalca,abobu}@csail.mit.edu
 
 ## Reference  
 **Patch-Based Discrete Registration of Clinical Brain Images**  
-[Adrian V. Dalca](http://adalca.mit.edu), [Andreea Bobu](https://people.eecs.berkeley.edu/~abobu/), [Natalia Rost](https://www.massgeneral.org/doctors/doctor.aspx?id=17477), [Polina Golland](https://people.csail.mit.edu/polina/)  
+[Adrian V. Dalca](https://adalca.github.io/), [Andreea Bobu](https://people.eecs.berkeley.edu/~abobu/), [Natalia Rost](https://www.massgeneral.org/doctors/doctor.aspx?id=17477), [Polina Golland](https://people.csail.mit.edu/polina/)  
 *In Proc. MICCAI-PATCHMI Patch-based Techniques in Medical Imaging*, LNCS 9993, pp 60-67, 2016.  
 [bibtex](reference.bib)
